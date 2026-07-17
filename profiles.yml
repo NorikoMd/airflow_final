@@ -1,0 +1,12 @@
+datamart:
+  outputs:
+    dev:
+      type: postgres
+      host: 172.18.0.206
+      port: 5432
+      user: postgres
+      password: admin123  # <--- Pastikan password ini sudah benar sesuai database VM3-mu
+      dbname: postgres
+      schema: production_schema
+      threads: 1
+  target: dev

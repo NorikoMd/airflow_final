@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+
+  - name: public_source
+
+    database: postgres
+
+    schema: public
+
+    tables:
+
+      - name: weather_raw
+
+      - name: earthquake_raw
+
+      - name: air_quality_raw
+
+      - name: disease_raw
