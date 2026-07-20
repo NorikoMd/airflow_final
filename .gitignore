@@ -1,8 +1,13 @@
-venv_docker/
-venv_airflow/
-logs/
 target/
+logs/
 dbt_packages/
+
+venv/
+venv_docker/
+
 __pycache__/
 *.pyc
+
 .env
+.DS_Store
+
